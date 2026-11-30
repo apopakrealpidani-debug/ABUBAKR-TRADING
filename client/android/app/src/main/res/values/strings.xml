@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ABUBAKR TRADING</string>
+    <string name="title_activity_main">ABUBAKR TRADING</string>
+    <string name="package_name">com.abubakrtrading.app</string>
+    <string name="custom_url_scheme">com.abubakrtrading.app</string>
+</resources>
